@@ -26,5 +26,7 @@ Point your browser to the [http://localhost:8080](http://localhost:8080) address
 The appliance has been made available but it not actually linked to any item of the OpenHAB's site map. By moving into the Configuration/Things section it is possible to have view of all the things currently associated to the environment.  
 1. Click on the thing representing the appliance you wish to link.  ![](https://raw.githubusercontent.com/wiki/ismb/jemma-remote-binding/appliance-configuration.png)  
 2. Click on the button beside the channel you want to activate.
-3. In the dialog select the item to which the appliance thing has to be linked.
-![](https://raw.githubusercontent.com/wiki/ismb/jemma-remote-binding/link-menu.png)
+3. In the dialog select the item to which the appliance thing has to be linked i.e. the DemoSwitch.  
+
+![](https://raw.githubusercontent.com/wiki/ismb/jemma-remote-binding/link-menu.png)  
+
