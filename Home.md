@@ -14,7 +14,7 @@ Make sure to have an OpenHAB environment up and running otherwise setup a new on
 ## Configuring the OpenHAB environment
 To make OpenHAB aware of JRB existence it is required to edit the demo.things configuration file typically in _demo-resources/src/main/resources/things_. Append a line which defines the Thing the framework has to instantiate and with what configuration parameters.  
 
-```jemmaremotebinding:jemma:jemma1 [address="127.0.0.1", port="8080", username="admin", password="Admin"]```  
+```jemmaremotebinding:jemma:jemma1 [address="192.168.1.2", port="8080", username="admin", password="Admin"]```  
 
 Make sure to replace the arguments reported in the previous sample line with information valid to your JEMMA instance.
 
