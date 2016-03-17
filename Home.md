@@ -10,7 +10,7 @@ Make sure to have an OpenHAB environment up and running otherwise setup a new on
 1. Clone this repository into one folder local to your machine or add a new Git repository inside your Eclipse IDE.
 2. From within the Eclipse IDE import the JEMMA binding project into the OpenHAB workspace.
 3. In the OpenHAB run configuration select the JEMMA remote binding plug-in
-
+![](https://raw.githubusercontent.com/wiki/ismb/jemma-remote-binding/binding-selection.png)
 ## Configuring the OpenHAB environment
 To make OpenHAB aware of JRB existence it is required to edit the demo.things configuration file typically in _demo-resources/src/main/resources/things_. Append a line which defines the Thing the framework has to instantiate and with what configuration parameters.  
 
