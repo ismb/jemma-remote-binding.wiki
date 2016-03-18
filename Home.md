@@ -7,6 +7,7 @@ The JEMMA remote binding provides a preliminary approach toward its complete int
 
 ## Setting up the JRB
 Make sure to have an OpenHAB environment up and running otherwise setup a new one following [this guide](https://github.com/openhab/openhab-distro/blob/master/docs/sources/development/ide.md). If you haven't already one, set up a JEMMA gateway following [this guide](https://github.com/ismb/jemma/wiki/Running-JEMMA-release-with-a-FlexKey) and **run it** on your designed host machine.  
+  
 1. Clone this repository into one folder local to your machine or add a new Git repository inside your Eclipse IDE.
 2. From within the Eclipse IDE import the JEMMA binding project into the OpenHAB workspace.
 3. In the OpenHAB run configuration select the JEMMA remote binding plug-in  
@@ -24,6 +25,7 @@ Make sure to replace the arguments reported in the previous sample line with inf
 
 Point your browser to the [http://localhost:8080](http://localhost:8080) address and select the the OpenHAB Paper UI - . If you have any appliance currently associated to your JEMMA gateway the discovery service implemented in the JRB will find it and put into the Inbox of discovered results. By selecting the "+" button you can make the appliance available to OpenHAB and the associated ThingHandler to be instantiated.  
 The appliance has been made available but it not actually linked to any item of the OpenHAB's site map. By moving into the Configuration/Things section it is possible to have a view of all the things currently associated to the environment.  
+
 1. Click on the thing representing the appliance you wish to link.  
   ![](https://raw.githubusercontent.com/wiki/ismb/jemma-remote-binding/appliance-configuration.png)  
 2. Click on the button beside the channel you want to activate.
