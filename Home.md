@@ -6,7 +6,7 @@ The JEMMA remote binding provides a preliminary approach toward its complete int
 ![](https://raw.githubusercontent.com/wiki/ismb/jemma-remote-binding/Jemma-binding.png)
 
 ## Setting up the JRB
-Make sure to have an OpenHAB environment up and running otherwise setup a new one following [this guide](https://github.com/openhab/openhab-distro/blob/master/docs/sources/development/ide.md). If you haven't already one, set up a JEMMA gateway following [this guide](https://github.com/ismb/jemma/wiki/Running-JEMMA-release-with-a-FlexKey) and **run it** on your designed host machine.
+Make sure to have an OpenHAB environment up and running otherwise setup a new one following [this guide](https://github.com/openhab/openhab-distro/blob/master/docs/sources/development/ide.md). If you haven't already one, set up a JEMMA gateway following [this guide](https://github.com/ismb/jemma/wiki/Running-JEMMA-release-with-a-FlexKey) and **run it** on your designed host machine.  
 1. Clone this repository into one folder local to your machine or add a new Git repository inside your Eclipse IDE.
 2. From within the Eclipse IDE import the JEMMA binding project into the OpenHAB workspace.
 3. In the OpenHAB run configuration select the JEMMA remote binding plug-in  
