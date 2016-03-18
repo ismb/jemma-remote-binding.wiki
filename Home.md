@@ -24,7 +24,7 @@ Make sure to replace the arguments reported in the previous sample line with inf
 ## Runtime configuration
 
 Point your browser to the [http://localhost:8080](http://localhost:8080) address and select the the OpenHAB Paper UI - . If you have any appliance currently associated to your JEMMA gateway the discovery service implemented in the JRB will find it and put into the Inbox of discovered results. By selecting the "+" button you can make the appliance available to OpenHAB and the associated ThingHandler to be instantiated.  
-The appliance has been made available but it not actually linked to any item of the OpenHAB's site map. By moving into the Configuration/Things section it is possible to have a view of all the things currently associated to the environment.  
+The appliance has been made available but it is not actually linked to any item of the OpenHAB's site map. By moving into the Configuration/Things section it is possible to have a view of all the things currently associated to the environment.  
 
 1. Click on the thing representing the appliance you wish to link.  
   ![](https://raw.githubusercontent.com/wiki/ismb/jemma-remote-binding/appliance-configuration.png)  
